@@ -1,0 +1,26 @@
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Environment
+.env
+
+# Dataset
+dataset/
+
+# Upload sementara
+uploads/*
+!uploads/.gitkeep
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary
+*.log
+.DS_Store
